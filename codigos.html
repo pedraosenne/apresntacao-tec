@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplos de Códigos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Exemplos de Códigos</div>
+    </header>
+    <div style="text-align:center; margin: 24px 0;">
+        <a href="index.html" class="btn">Voltar para o site</a>
+    </div>
+    <main>
+        <section class="apresentacoes">
+            <h2>Alguns Exemplos de Código</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>HTML</h3>
+<pre style="text-align:left; background:#222; color:#fff; padding:12px; border-radius:8px; font-size:1rem;">
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;Meu Site&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Olá Mundo!&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</pre>
+                </div>
+                <div class="card">
+                    <h3>CSS</h3>
+<pre style="text-align:left; background:#222; color:#fff; padding:12px; border-radius:8px; font-size:1rem;">
+body {
+  background: #e3f2fd;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+</pre>
+                </div>
+                <div class="card">
+                    <h3>JavaScript</h3>
+<pre style="text-align:left; background:#222; color:#fff; padding:12px; border-radius:8px; font-size:1rem;">
+function saudacao() {
+  alert('Bem-vindo ao site!');
+}
+saudacao();
+</pre>
+                </div>
+                <div class="card">
+                    <h3>HTML - Formulário de Contato</h3>
+<pre style="text-align:left; background:#222; color:#fff; padding:12px; border-radius:8px; font-size:1rem;">&lt;form action="/enviar" method="post"&gt;
+  &lt;label&gt;Nome:&lt;/label&gt;
+  &lt;input type="text" name="nome" required&gt;&lt;br&gt;
+  &lt;label&gt;Email:&lt;/label&gt;
+  &lt;input type="email" name="email" required&gt;&lt;br&gt;
+  &lt;label&gt;Mensagem:&lt;/label&gt;&lt;br&gt;
+  &lt;textarea name="mensagem" rows="4" required&gt;&lt;/textarea&gt;&lt;br&gt;
+  &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;
+</pre>
+                </div>
+                <div class="card">
+                    <h3>CSS - Card Responsivo com Hover</h3>
+<pre style="text-align:left; background:#222; color:#fff; padding:12px; border-radius:8px; font-size:1rem;">.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px #000;
+  padding: 32px 20px;
+  width: 240px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 24px #222;
+}
+@media (max-width: 600px) {
+  .card {
+    width: 100%;
+    padding: 24px 8px;
+  }
+}
+</pre>
+                </div>
+                <div class="card">
+                    <h3>JavaScript - Validação de Formulário</h3>
+<pre style="text-align:left; background:#222; color:#fff; padding:12px; border-radius:8px; font-size:1rem;">function validarFormulario() {
+  const nome = document.querySelector('[name=nome]').value;
+  const email = document.querySelector('[name=email]').value;
+  if (!nome || !email.includes('@')) {
+    alert('Preencha corretamente o nome e o email!');
+    return false;
+  }
+  return true;
+}
+document.querySelector('form').onsubmit = validarFormulario;
+</pre>
+                </div>
+                <div class="card">
+                    <h3>HTML - Página de Portfólio</h3>
+<pre style="text-align:left; background:#222; color:#fff; padding:12px; border-radius:8px; font-size:0.95rem; max-width:100%; overflow-x:auto;">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-br"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Portfólio - Maria Silva&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;h1&gt;Maria Silva&lt;/h1&gt;
+    &lt;nav&gt;
+      &lt;a href="#sobre"&gt;Sobre&lt;/a&gt; |
+      &lt;a href="#projetos"&gt;Projetos&lt;/a&gt; |
+      &lt;a href="#contato"&gt;Contato&lt;/a&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+  &lt;section id="sobre"&gt;
+    &lt;h2&gt;Sobre&lt;/h2&gt;
+    &lt;p&gt;Desenvolvedora Front-End apaixonada por tecnologia.&lt;/p&gt;
+  &lt;/section&gt;
+  &lt;section id="projetos"&gt;
+    &lt;h2&gt;Projetos&lt;/h2&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Site de receitas&lt;/li&gt;
+      &lt;li&gt;Landing page para eventos&lt;/li&gt;
+      &lt;li&gt;Dashboard de vendas&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/section&gt;
+  &lt;section id="contato"&gt;
+    &lt;h2&gt;Contato&lt;/h2&gt;
+    &lt;form&gt;
+      &lt;input type="text" placeholder="Seu nome" required&gt;
+      &lt;input type="email" placeholder="Seu email" required&gt;
+      &lt;textarea placeholder="Mensagem" required&gt;&lt;/textarea&gt;
+      &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+    &lt;/form&gt;
+  &lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+                </div>
+                <div class="card">
+                    <h3>CSS - Layout Grid Responsivo</h3>
+<pre style="text-align:left; background:#222; color:#fff; padding:12px; border-radius:8px; font-size:0.95rem; max-width:100%; overflow-x:auto;">
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  padding: 32px;
+}
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px #000;
+  padding: 32px 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 24px #222;
+}
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+    padding: 12px;
+  }
+}
+</pre>
+                </div>
+                <div class="card">
+                    <h3>JavaScript - To-Do List Interativa</h3>
+<pre style="text-align:left; background:#222; color:#fff; padding:12px; border-radius:8px; font-size:0.95rem; max-width:100%; overflow-x:auto;">
+const lista = document.querySelector('#lista');
+const input = document.querySelector('#tarefa');
+const btn = document.querySelector('#adicionar');
+btn.onclick = function() {
+  if (input.value.trim() !== '') {
+    const li = document.createElement('li');
+    li.textContent = input.value;
+    li.onclick = function() {
+      li.classList.toggle('feito');
+    };
+    lista.appendChild(li);
+    input.value = '';
+  }
+};
+// HTML:
+// <input id="tarefa" type="text" placeholder="Nova tarefa">
+// <button id="adicionar">Adicionar</button>
+// <ul id="lista"></ul>
+// CSS:
+// .feito { text-decoration: line-through; color: #888; }
+</pre>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Exemplos de Códigos</p>
+    </footer>
+</body>
+</html>
